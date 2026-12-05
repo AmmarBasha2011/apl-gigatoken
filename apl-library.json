@@ -1,0 +1,20 @@
+{
+  "name": "gigatoken",
+  "package": "gigatoken",
+  "version": "1.0.0",
+  "title": "مكتبة gigatoken — مكتبة gigatoken للغة APL للغة APL",
+  "description": "مكتبة gigatoken للغة APL. كلمات عربية للغة APL تلف حزمة gigatoken.",
+  "entry": "gigatoken_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gigatoken"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gigatoken"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gigatoken"
+}
