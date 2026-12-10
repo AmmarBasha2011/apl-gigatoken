@@ -3,7 +3,7 @@
  "package": "gigatoken",
  "version": "1.0.0",
  "title": "مكتبة gigatoken للغة APL",
- "description": "مكتبة gigatoken للغة APL. كلمات عربية للغة APL تلف حزمة gigatoken.",
+ "description": "تقطيع المستندات بسرعة غيغابايت/ث بأسماء عربية: تدريب BPE والعدّ المسبق.",
  "entry": "gigatoken_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
